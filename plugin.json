@@ -1,0 +1,17 @@
+{
+  "name": "pmg-mvp-scope-cutting-razor",
+  "displayName": "Cutting MVP Scope Without Losing Core Value Using the Scope Razor (Cắt gọn phạm vi MVP không mất giá trị cốt lõi bằng Scope Razor)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-mvp-scope-cutting-razor",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Cutting MVP Scope Without Losing Core Value Using the Scope Razor | Cắt gọn phạm vi MVP không mất giá trị cốt lõi bằng Scope Razor - Áp dụng các khung tinh gọn phạm vi như MoSCoW",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-mvp-scope-cutting-razor (Cắt gọn phạm vi MVP không mất giá trị cốt lõi bằng Scope Razor) to my current task",
+    "Validate inputs and checklist for pmg-mvp-scope-cutting-razor"
+  ]
+}
